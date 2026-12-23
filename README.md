@@ -1,23 +1,18 @@
-Samradhi Kaushal
-I build Python APIs and React applications. I’m a final-year Computer Science student at JIIT Noida, looking for software engineering roles.
+# 💫 About Me:
+👋 Hey, I'm Samradhi Kaushal!<br><br>🎓 Final-year Computer Science Engineering student at JIIT, Noida.<br><br>💻 I enjoy building full-stack applications, designing backend systems, and exploring the intersection of AI and cloud security.<br><br>🚀 Currently working on InfraScope, an AI-assisted cloud infrastructure security tool.<br><br>🌱 Exploring System Design, AWS, and Generative AI while sharpening my DSA skills.<br><br>🤝 Open to collaborating on open-source projects, AI-powered applications, and developer tools.<br><br>💬 Ask me about Python, Django, React, SQL, REST APIs, and AWS.<br><br>🎨 Beyond code, I love graphic design, video editing, and bringing creative ideas to life.<br><br>⚡ Fun fact: I can spend hours debugging code and just as long choosing the perfect font.
 
-LinkedIn · LeetCode · All repositories
-ScamGraph Investigator
-Does sharing an IP address mean two websites belong to the same scam campaign?
 
-I built an offline investigation tool for the EnfoldAI Hackathon to explore that question. In one test case, a fictional bookshop shares a server and a tracking tag with a suspicious site. My graph keeps them separate and shows which clues would justify a link.
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=samradhi-kaushal&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=samradhi-kaushal&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=samradhi-kaushal&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-The project uses Python, Flask and NetworkX to trace connections across 332 synthetic indicators. Reviewers can inspect each connection and export the evidence as PDF or JSON.
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=samradhi-kaushal&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-Two-minute walkthrough · Graph logic · Tests
-More projects
-PricePulse · Price and stock tracking
-I built a Django and React app that records failed checks alongside price history. Users can tell when a price stayed the same and when the tracker missed a reading. Design notes
+---
+[![](https://komarev.com/ghpvc/?username=samradhi-kaushal&icon=0&color=6)](https://visitcount.itsvg.in)
 
-InfraScope · Cloud security
-I wrote the Python parser for our team’s Terraform analysis tool. It turns configuration files into structured data so we can trace dependencies between cloud resources. Parser code
-
-FairWork · Contract review
-I built the login, upload and clause search APIs for our team’s document advisor. We used Legal-BERT to compare contract clauses with 9,447 labelled examples. Backend code
-During my internship at Hinata Polymers, I cleaned product development data with SQL and Excel and built Power BI reports to compare trends across products.
--->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
